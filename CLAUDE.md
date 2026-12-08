@@ -26,7 +26,7 @@ Mímir is **the serving layer** for the platform's reference data — the head O
 
 - `dotnet build Mimir.slnx` — warnings are errors; a single warning fails.
 - `dotnet test Mimir.slnx` — xUnit v3 + Shouldly on Microsoft.Testing.Platform. **VSTest `--filter` does NOT work** — use `dotnet test tests/<Project> -- --filter-class "*.<ClassName>"`. `CountryQueryHandlerContainerTests` needs Docker (Testcontainers Postgres); the full wire E2E for the well-and-wire read path additionally lives in Yggdrasil's `Hosting.Web.Server.Tests` (`CountryLookupE2ETests`), which consumes this realm's packages across the genuine NuGet crossing. bUnit tests live in `Reference.Components.FluentUI.Tests` and must register the validator themselves (`Services.AddScoped<IValidator<CountryRequest>, CountryRequestValidator>()`) — Asgard's `FormValidator` resolves it from DI; at a real host the registration is generated, in bUnit it is not.
-- SDK pinned by `global.json`: `11.0.100-` prerelease.
+- SDK pinned by `global.json`: `11.0.100`.
 
 ## Architecture Facts (decided — do not re-litigate)
 

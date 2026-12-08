@@ -16,7 +16,7 @@
 		<!-- Runtime registration only (AddDbContextFactory<ReferenceDbContext>), no migrations
 		     assembly name is ever passed, so this project never runs migrations itself, matching
 		     Identity.Web.Server's identical Npgsql-direct dependency for the same reason. -->
-		<PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="11.*-*" />
+		<PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="11.*" />
 		<ProjectReference Include="../Reference.Contracts/Reference.Contracts.csproj" />
 	</ItemGroup>
 </Project>
